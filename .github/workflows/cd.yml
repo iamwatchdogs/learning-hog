@@ -75,7 +75,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup uv with Python 3.13
-        uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4 # v10.1.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           # Release builds must not restore Actions-cache state (see the
           # caching note in the header); this is also setup-uv's `auto`
@@ -127,7 +127,7 @@ jobs:
           merge-multiple: true
 
       - name: Create or update release and upload assets
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3
         with:
           # Tag push -> creates the release if missing; release event ->
           # appends to the published release.
